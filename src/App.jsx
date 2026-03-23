@@ -1,9 +1,9 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 
-const NINJA_KEY = 'YfmWRuBXwdnX8Fttmt1Dgzknuq4irHj5R6H2h3gE'
-const GIPHY_KEY = 'G7zzymMkoqKjU52sRmW65NgRCwk4I8je'
-const GEMINI_KEY = 'AIzaSyD612yNVwKrbhWygLuEMT1DSsNPnoIZgQI'
+const NINJA_KEY = import.meta.env.VITE_NINJA_API_KEY
+const GIPHY_KEY = import.meta.env.VITE_GIPHY_API_KEY
+const GEMINI_KEY = import.meta.env.VITE_GEMINI_API_KEY
 
 function App() {
   const [query, setQuery] = useState('')
